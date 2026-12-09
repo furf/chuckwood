@@ -23,9 +23,9 @@
   "repository": "github:furf/chuckwood",
   "devDependencies": {
     "@types/jest": "^24.0.17",
-    "jest": "^24.8.0",
+    "jest": "^30.5.2",
     "rimraf": "^2.6.3",
-    "ts-jest": "^24.0.2",
+    "ts-jest": "^29.4.15",
     "tslint": "^5.18.0",
     "typescript": "^3.5.3"
   }
